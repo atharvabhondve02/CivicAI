@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="150dp"
+    android:viewportWidth="360"
+    android:viewportHeight="150">
+
+    <!-- Background hills -->
+    <path
+        android:fillColor="#E4F1FF"
+        android:pathData="M0,90 Q50,55 100,90 Q160,45 220,85 Q290,45 360,80 L360,150 L0,150 Z"/>
+
+    <!-- City buildings -->
+    <path
+        android:fillColor="#8DBCEB"
+        android:pathData="M10,85 L10,55 L25,55 L25,85 Z
+        M30,85 L30,35 L48,35 L48,85 Z
+        M53,85 L53,60 L72,60 L72,85 Z
+        M80,85 L80,20 L103,20 L103,85 Z
+        M108,85 L108,48 L128,48 L128,85 Z
+        M135,85 L135,58 L153,58 L153,85 Z
+        M160,85 L160,30 L185,30 L185,85 Z
+        M192,85 L192,50 L211,50 L211,85 Z
+        M218,85 L218,15 L242,15 L242,85 Z
+        M250,85 L250,48 L269,48 L269,85 Z
+        M278,85 L278,32 L300,32 L300,85 Z
+        M308,85 L308,55 L326,55 L326,85 Z
+        M332,85 L332,42 L350,42 L350,85 Z"/>
+
+    <!-- Building windows -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M15,62 L20,62 L20,68 L15,68 Z
+        M35,43 L41,43 L41,49 L35,49 Z
+        M85,30 L91,30 L91,37 L85,37 Z
+        M96,30 L101,30 L101,37 L96,37 Z
+        M85,43 L91,43 L91,50 L85,50 Z
+        M165,40 L172,40 L172,47 L165,47 Z
+        M177,40 L182,40 L182,47 L177,47 Z
+        M224,27 L231,27 L231,34 L224,34 Z
+        M236,27 L240,27 L240,34 L236,34 Z
+        M224,42 L231,42 L231,49 L224,49 Z
+        M284,42 L291,42 L291,49 L284,49 Z
+        M338,51 L344,51 L344,57 L338,57 Z"/>
+
+    <!-- Ground and river -->
+    <path
+        android:fillColor="#176B87"
+        android:pathData="M0,88 L360,88 L360,150 L0,150 Z"/>
+
+    <path
+        android:fillColor="#B9E5F5"
+        android:pathData="M0,105 Q90,96 180,108 Q270,118 360,104 L360,150 L0,150 Z"/>
+
+    <!-- Bridge -->
+    <path
+        android:fillColor="#101D35"
+        android:pathData="M110,105 L250,105 L250,111 L110,111 Z
+        M115,105 Q180,40 245,105 L240,105 Q180,52 120,105 Z"/>
+
+</vector>

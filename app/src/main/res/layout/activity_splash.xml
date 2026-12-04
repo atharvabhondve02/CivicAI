@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_splash">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_marginBottom="100dp">
+
+        <TextView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:gravity="center"
+            android:background="@drawable/bg_logo"
+            android:text="C"
+            android:textColor="@color/white"
+            android:textSize="62sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="CivicAI"
+            android:textColor="@color/navy"
+            android:textSize="43sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Smart City. Smart Citizens."
+            android:textColor="#243B60"
+            android:textSize="17sp"/>
+
+        <View
+            android:layout_width="110dp"
+            android:layout_height="4dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/teal"/>
+
+        <ProgressBar
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:layout_marginTop="45dp"
+            android:indeterminateTint="@color/teal"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="BUILDING BETTER CITIES TOGETHER"
+            android:textColor="@color/navy"
+            android:textSize="11sp"
+            android:letterSpacing="0.08"/>
+
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="175dp"
+        android:layout_gravity="bottom"
+        android:src="@drawable/city_skyline"
+        android:scaleType="fitXY"
+        android:contentDescription="Illustrated city skyline"/>
+
+</FrameLayout>
