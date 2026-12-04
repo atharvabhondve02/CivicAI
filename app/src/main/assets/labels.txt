@@ -1,0 +1,5 @@
+0 Pothole
+1 Garbage
+2 Broken_Streetlight
+3 Water_Leakage
+4 Damaged_Road
