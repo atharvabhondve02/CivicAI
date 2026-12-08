@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:id="@+id/btnTurning18Back"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←  Back to Citizen Services"
+            android:textColor="#173B67"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:padding="8dp" />
+
+        <!-- Dark Header Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#102D50"
+            android:padding="22dp"
+            android:layout_marginTop="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CIVICAI  •  CITIZEN SERVICES"
+                android:textColor="#BBD7FF"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your Journey to 18"
+                android:textColor="#FFFFFF"
+                android:textSize="27sp"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="A new chapter begins. Understand your documents, registrations and important government services."
+                android:textColor="#DCE8F7"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="INDIA  •  MAHARASHTRA"
+                android:textColor="#FFFFFF"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:background="#244B75"
+                android:padding="9dp"
+                android:layout_marginTop="18dp" />
+
+        </LinearLayout>
+
+        <!-- Services Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="What Can You Apply For?"
+            android:textColor="#173B67"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Voter ID Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#173B67"
+            android:padding="17dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="01  •  VOTER REGISTRATION"
+                android:textColor="#AFCDF2"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Voter ID"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="7dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Eligible Indian citizens can register from age 18 using Form 6."
+                android:textColor="#E1EAF5"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+        <!-- Driving Licence Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#173B67"
+            android:padding="17dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="02  •  TRANSPORT SERVICES"
+                android:textColor="#AFCDF2"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Driving Licence"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="7dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Generally, you can apply for a non-transport vehicle licence from age 18. Transport vehicle rules generally require age 20."
+                android:textColor="#E1EAF5"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+        <!-- PAN Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#173B67"
+            android:padding="17dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="03  •  TAX IDENTIFICATION"
+                android:textColor="#AFCDF2"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PAN Card"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="7dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PAN applications are also available for minors through the applicable representative process."
+                android:textColor="#E1EAF5"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+        <!-- Aadhaar Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#173B67"
+            android:padding="17dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="04  •  IDENTITY SERVICES"
+                android:textColor="#AFCDF2"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aadhaar Card"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="7dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Aadhaar enrolment is available to residents of all ages. You do not need to wait until 18."
+                android:textColor="#E1EAF5"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+        <!-- Passport Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#173B67"
+            android:padding="17dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="05  •  TRAVEL DOCUMENT"
+                android:textColor="#AFCDF2"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Passport"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="7dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Minors can also hold passports. Check the adult applicant category and current requirements when applying or renewing after 18."
+                android:textColor="#E1EAF5"
+                android:textSize="13sp"
+                android:layout_marginTop="5dp" />
+
+        </LinearLayout>
+
+        <!-- Government Portals Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Official Government Portals"
+            android:textColor="#173B67"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Use these official websites to apply and check service information."
+            android:textColor="#64748B"
+            android:textSize="13sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Portal Row 1 -->
+        <TextView
+            android:id="@+id/btnTurning18Voter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Voter Registration                         ↗"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="#173B67"
+            android:padding="18dp"
+            android:layout_marginBottom="9dp"
+            android:gravity="center_vertical" />
+
+        <!-- Portal Row 2 -->
+        <TextView
+            android:id="@+id/btnTurning18Driving"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Driving Licence                            ↗"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="#173B67"
+            android:padding="18dp"
+            android:layout_marginBottom="9dp"
+            android:gravity="center_vertical" />
+
+        <!-- Portal Row 3 -->
+        <TextView
+            android:id="@+id/btnTurning18Pan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PAN Card Services                       ↗"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="#173B67"
+            android:padding="18dp"
+            android:layout_marginBottom="9dp"
+            android:gravity="center_vertical" />
+
+        <!-- Portal Row 4 -->
+        <TextView
+            android:id="@+id/btnTurning18Aadhaar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aadhaar Services                          ↗"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="#173B67"
+            android:padding="18dp"
+            android:layout_marginBottom="9dp"
+            android:gravity="center_vertical" />
+
+        <!-- Portal Row 5 -->
+        <TextView
+            android:id="@+id/btnTurning18Passport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Passport Services                         ↗"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:background="#173B67"
+            android:padding="18dp"
+            android:layout_marginBottom="9dp"
+            android:gravity="center_vertical" />
+
+        <!-- Safety Note -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E2ECF8"
+            android:padding="16dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Stay Safe While Applying"
+                android:textColor="#173B67"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Always use official government websites. Never share your OTP, password or identity details with unofficial services."
+                android:textColor="#475569"
+                android:textSize="13sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

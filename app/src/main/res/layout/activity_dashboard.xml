@@ -11,7 +11,8 @@
         android:orientation="vertical"
         android:padding="20dp">
 
-        <!-- Header -->
+        <!-- HEADER -->
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -30,16 +31,51 @@
                     android:text="CivicAI"
                     android:textColor="#101D35"
                     android:textSize="27sp"
-                    android:textStyle="bold"/>
+                    android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Your city. Your voice."
                     android:textColor="#667085"
-                    android:textSize="13sp"/>
+                    android:textSize="13sp" />
 
             </LinearLayout>
+
+            <!-- NOTIFICATION BELL -->
+
+            <FrameLayout
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:layout_marginEnd="10dp">
+
+                <TextView
+                    android:id="@+id/btnNotifications"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_input"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:text="🔔"
+                    android:textSize="23sp" />
+
+                <TextView
+                    android:id="@+id/txtNotificationBadge"
+                    android:layout_width="19dp"
+                    android:layout_height="19dp"
+                    android:layout_gravity="top|end"
+                    android:background="@drawable/bg_notification_badge"
+                    android:gravity="center"
+                    android:text=""
+                    android:textColor="#FFFFFF"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+            </FrameLayout>
+
+            <!-- PROFILE -->
 
             <TextView
                 android:id="@+id/tvProfile"
@@ -50,55 +86,164 @@
                 android:text="U"
                 android:textColor="#FFFFFF"
                 android:textSize="21sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
         </LinearLayout>
 
-        <!-- Welcome -->
+        <!-- WELCOME -->
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
             android:text="Hello, Citizen! 👋"
             android:textColor="#101D35"
-            android:textSize="23sp"
-            android:textStyle="bold"/>
+            android:textSize="24sp"
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="5dp"
+            android:layout_marginTop="6dp"
             android:text="Let's make our city better together."
             android:textColor="#667085"
-            android:textSize="14sp"/>
+            android:textSize="14sp" />
 
-        <!-- Main AI Camera Card -->
+        <!-- CITIZEN STATISTICS -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="Your Complaint Overview"
+            android:textColor="#101D35"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="105dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/bg_input"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <TextView
+                    android:id="@+id/txtCitizenTotal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#1769D2"
+                    android:textSize="27sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="Total"
+                    android:textColor="#667085"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="105dp"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="5dp"
+                android:background="@drawable/bg_input"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <TextView
+                    android:id="@+id/txtCitizenPending"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#B86B00"
+                    android:textSize="27sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="Pending"
+                    android:textColor="#667085"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="105dp"
+                android:layout_weight="1"
+                android:layout_marginStart="5dp"
+                android:background="@drawable/bg_input"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <TextView
+                    android:id="@+id/txtCitizenResolved"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textColor="#16834B"
+                    android:textSize="27sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="Resolved"
+                    android:textColor="#667085"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- REPORT A PROBLEM -->
+
         <LinearLayout
             android:id="@+id/btnScanProblem"
             android:layout_width="match_parent"
-            android:layout_height="190dp"
-            android:layout_marginTop="24dp"
+            android:layout_height="195dp"
+            android:layout_marginTop="25dp"
             android:background="@drawable/bg_logo"
+            android:clickable="true"
+            android:elevation="4dp"
+            android:focusable="true"
             android:gravity="center"
             android:orientation="vertical"
-            android:padding="20dp"
-            android:clickable="true"
-            android:focusable="true">
+            android:padding="20dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="📷"
-                android:textSize="42sp"/>
+                android:textSize="42sp" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="8dp"
+                android:layout_marginTop="9dp"
                 android:text="REPORT A PROBLEM"
                 android:textColor="#FFFFFF"
                 android:textSize="20sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -106,31 +251,41 @@
                 android:layout_marginTop="6dp"
                 android:text="Scan a civic issue using AI"
                 android:textColor="#DCEEFF"
-                android:textSize="13sp"/>
+                android:textSize="13sp" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="9dp"
+                android:layout_marginTop="10dp"
                 android:text="✦ AI POWERED DETECTION"
                 android:textColor="#20E0B5"
                 android:textSize="11sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
 
         </LinearLayout>
 
-        <!-- Explore Section -->
+        <!-- EXPLORE CIVICAI -->
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
-            android:layout_marginBottom="14dp"
+            android:layout_marginTop="30dp"
             android:text="Explore CivicAI"
             android:textColor="#101D35"
-            android:textSize="20sp"
-            android:textStyle="bold"/>
+            android:textSize="21sp"
+            android:textStyle="bold" />
 
-        <!-- First Row -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="16dp"
+            android:text="Everything you need to connect with your city."
+            android:textColor="#667085"
+            android:textSize="13sp" />
+
+        <!-- FIRST ROW -->
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -139,78 +294,85 @@
             <LinearLayout
                 android:id="@+id/btnMyComplaints"
                 android:layout_width="0dp"
-                android:layout_height="120dp"
-                android:layout_weight="1"
+                android:layout_height="135dp"
                 android:layout_marginEnd="7dp"
+                android:layout_weight="1"
                 android:background="@drawable/bg_input"
+                android:clickable="true"
+                android:elevation="2dp"
+                android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:clickable="true"
-                android:focusable="true">
+                android:padding="10dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="📋"
-                    android:textSize="28sp"/>
+                    android:textSize="30sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="9dp"
                     android:text="My Complaints"
                     android:textColor="#101D35"
-                    android:textStyle="bold"
-                    android:textSize="14sp"/>
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
                     android:text="Track your reports"
                     android:textColor="#667085"
-                    android:textSize="11sp"/>
+                    android:textSize="11sp" />
 
             </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/btnCivicMap"
                 android:layout_width="0dp"
-                android:layout_height="120dp"
-                android:layout_weight="1"
+                android:layout_height="135dp"
                 android:layout_marginStart="7dp"
+                android:layout_weight="1"
                 android:background="@drawable/bg_input"
+                android:clickable="true"
+                android:elevation="2dp"
+                android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:clickable="true"
-                android:focusable="true">
+                android:padding="10dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="🗺️"
-                    android:textSize="28sp"/>
+                    android:textSize="30sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="9dp"
                     android:text="Live Civic Map"
                     android:textColor="#101D35"
-                    android:textStyle="bold"
-                    android:textSize="14sp"/>
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
                     android:text="Explore city issues"
                     android:textColor="#667085"
-                    android:textSize="11sp"/>
+                    android:textSize="11sp" />
 
             </LinearLayout>
 
         </LinearLayout>
 
-        <!-- Second Row -->
+        <!-- SECOND ROW -->
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -220,78 +382,85 @@
             <LinearLayout
                 android:id="@+id/btnCitizenServices"
                 android:layout_width="0dp"
-                android:layout_height="120dp"
-                android:layout_weight="1"
+                android:layout_height="135dp"
                 android:layout_marginEnd="7dp"
+                android:layout_weight="1"
                 android:background="@drawable/bg_input"
+                android:clickable="true"
+                android:elevation="2dp"
+                android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:clickable="true"
-                android:focusable="true">
+                android:padding="10dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="🏛️"
-                    android:textSize="28sp"/>
+                    android:textSize="30sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="9dp"
                     android:text="Citizen Services"
                     android:textColor="#101D35"
-                    android:textStyle="bold"
-                    android:textSize="14sp"/>
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
                     android:text="Aadhaar, PAN, Passport"
                     android:textColor="#667085"
-                    android:textSize="10sp"/>
+                    android:textSize="10sp" />
 
             </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/btnAIAssistant"
                 android:layout_width="0dp"
-                android:layout_height="120dp"
-                android:layout_weight="1"
+                android:layout_height="135dp"
                 android:layout_marginStart="7dp"
+                android:layout_weight="1"
                 android:background="@drawable/bg_input"
+                android:clickable="true"
+                android:elevation="2dp"
+                android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:clickable="true"
-                android:focusable="true">
+                android:padding="10dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="🤖"
-                    android:textSize="28sp"/>
+                    android:textSize="30sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="9dp"
                     android:text="AI Assistant"
                     android:textColor="#101D35"
-                    android:textStyle="bold"
-                    android:textSize="14sp"/>
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
                     android:text="Get civic help"
                     android:textColor="#667085"
-                    android:textSize="11sp"/>
+                    android:textSize="11sp" />
 
             </LinearLayout>
 
         </LinearLayout>
 
-        <!-- Third Row -->
+        <!-- THIRD ROW -->
+
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -301,88 +470,95 @@
             <LinearLayout
                 android:id="@+id/btnEmergency"
                 android:layout_width="0dp"
-                android:layout_height="120dp"
-                android:layout_weight="1"
+                android:layout_height="135dp"
                 android:layout_marginEnd="7dp"
+                android:layout_weight="1"
                 android:background="@drawable/bg_input"
+                android:clickable="true"
+                android:elevation="2dp"
+                android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:clickable="true"
-                android:focusable="true">
+                android:padding="10dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="🚑"
-                    android:textSize="28sp"/>
+                    android:textSize="30sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="9dp"
                     android:text="Emergency Help"
                     android:textColor="#101D35"
-                    android:textStyle="bold"
-                    android:textSize="14sp"/>
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
                     android:text="Find urgent help"
                     android:textColor="#667085"
-                    android:textSize="11sp"/>
+                    android:textSize="11sp" />
 
             </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/btnRewards"
                 android:layout_width="0dp"
-                android:layout_height="120dp"
-                android:layout_weight="1"
+                android:layout_height="135dp"
                 android:layout_marginStart="7dp"
+                android:layout_weight="1"
                 android:background="@drawable/bg_input"
+                android:clickable="true"
+                android:elevation="2dp"
+                android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:clickable="true"
-                android:focusable="true">
+                android:padding="10dp">
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="🏆"
-                    android:textSize="28sp"/>
+                    android:textSize="30sp" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="9dp"
                     android:text="Rewards and Points"
                     android:textColor="#101D35"
-                    android:textStyle="bold"
-                    android:textSize="14sp"/>
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
                     android:text="Earn for valid reports"
                     android:textColor="#667085"
-                    android:textSize="11sp"/>
+                    android:textSize="11sp" />
 
             </LinearLayout>
 
         </LinearLayout>
 
-        <!-- Bottom Space -->
+        <!-- FOOTER -->
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="25dp"
-            android:layout_marginBottom="15dp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="18dp"
             android:gravity="center"
+            android:letterSpacing="0.08"
             android:text="BUILDING BETTER CITIES TOGETHER"
             android:textColor="#8A9BB2"
-            android:textSize="10sp"
-            android:letterSpacing="0.08"/>
+            android:textSize="10sp" />
 
     </LinearLayout>
 

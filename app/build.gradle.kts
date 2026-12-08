@@ -43,4 +43,8 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
+    implementation("org.tensorflow:tensorflow-lite:2.16.1")
+    implementation("org.maplibre.gl:android-sdk:13.6.1")
+    implementation("androidx.work:work-runtime:2.10.0")
+    implementation("androidx.cardview:cardview:1.0.0")
 }

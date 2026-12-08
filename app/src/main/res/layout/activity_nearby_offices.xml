@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F7FC">
+
+    <TextView
+        android:id="@+id/btnOfficesBack"
+        android:layout_width="wrap_content"
+        android:layout_height="48dp"
+        android:gravity="center_vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:text="←  Back"
+        android:textColor="#246BCE"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nearby Government Offices"
+        android:textColor="#173B67"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="4dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Find government services and offices around your location."
+        android:textColor="#64748B"
+        android:textSize="13sp"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingBottom="12dp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:id="@+id/btnOfficeAll"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="All"
+                android:gravity="center"
+                android:paddingStart="18dp"
+                android:paddingEnd="18dp"
+                android:layout_marginEnd="7dp"
+                android:textStyle="bold"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnOfficeAadhaar"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Aadhaar"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginEnd="7dp"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnOfficePassport"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Passport"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginEnd="7dp"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnOfficeRTO"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="RTO"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginEnd="7dp"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnOfficePost"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Post Office"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginEnd="7dp"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnOfficeAaple"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Aaple Sarkar"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:layout_marginEnd="7dp"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/btnOfficeMunicipal"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Municipal"
+                android:gravity="center"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/btnFindMyLocation"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginStart="14dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="9dp"
+        android:gravity="center"
+        android:text="◎  Find Offices Near My Location"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:background="#246BCE" />
+
+    <TextView
+        android:id="@+id/txtOfficeInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Loading nearby government offices..."
+        android:textColor="#475569"
+        android:textSize="13sp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="8dp" />
+
+    <org.maplibre.android.maps.MapView
+        android:id="@+id/officesMapView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

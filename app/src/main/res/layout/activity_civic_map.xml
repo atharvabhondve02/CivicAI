@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F7FC">
+
+    <org.maplibre.android.maps.MapView
+        android:id="@+id/civicMapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Top header and filters -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <TextView
+            android:id="@+id/btnMapBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="‹  Back"
+            android:textColor="#101D35"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="6dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Live Civic Map"
+            android:textColor="#101D35"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explore civic issues around your city"
+            android:textColor="#718096"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnFilterAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="All"
+                    android:textColor="#FFFFFF"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:paddingHorizontal="18dp"
+                    android:paddingVertical="10dp"
+                    android:background="#1769AA" />
+
+                <TextView
+                    android:id="@+id/btnFilterPending"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pending"
+                    android:textColor="#45546A"
+                    android:textSize="13sp"
+                    android:paddingHorizontal="18dp"
+                    android:paddingVertical="10dp"
+                    android:layout_marginStart="8dp"
+                    android:background="#E8EEF5" />
+
+                <TextView
+                    android:id="@+id/btnFilterProgress"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="In Progress"
+                    android:textColor="#45546A"
+                    android:textSize="13sp"
+                    android:paddingHorizontal="18dp"
+                    android:paddingVertical="10dp"
+                    android:layout_marginStart="8dp"
+                    android:background="#E8EEF5" />
+
+                <TextView
+                    android:id="@+id/btnFilterResolved"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Resolved"
+                    android:textColor="#45546A"
+                    android:textSize="13sp"
+                    android:paddingHorizontal="18dp"
+                    android:paddingVertical="10dp"
+                    android:layout_marginStart="8dp"
+                    android:background="#E8EEF5" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+    </LinearLayout>
+
+    <!-- Bottom information panel -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:layout_margin="16dp"
+        android:padding="14dp"
+        android:background="#FFFFFF"
+        android:elevation="8dp">
+
+        <TextView
+            android:id="@+id/txtMapInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Loading civic complaints..."
+            android:textColor="#101D35"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="🟡 Pending     🔵 In Progress     🟢 Resolved"
+            android:textColor="#45546A"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="© OpenStreetMap contributors"
+            android:textColor="#718096"
+            android:textSize="11sp" />
+
+    </LinearLayout>
+
+</FrameLayout>

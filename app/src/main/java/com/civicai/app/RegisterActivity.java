@@ -1,7 +1,10 @@
+
 package com.civicai.app;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.util.Patterns;
 import android.widget.Button;
 import android.widget.EditText;
@@ -10,12 +13,26 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import org.json.JSONObject;
+
+import java.io.BufferedReader;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.OutputStream;
+import java.net.HttpURLConnection;
+import java.net.URL;
+
 public class RegisterActivity extends AppCompatActivity {
 
     EditText etName, etRegEmail, etMobile;
     EditText etRegPassword, etConfirmPassword;
     Button btnRegister;
     TextView tvBackToLogin;
+
+    private static final String BASE_URL =
+            ApiConfig.BASE_URL + "api/users/register";
+
+    Handler mainHandler = new Handler(Looper.getMainLooper());
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -85,10 +102,133 @@ public class RegisterActivity extends AppCompatActivity {
             return;
         }
 
-        Toast.makeText(
-                this,
-                "Registration validation successful!",
-                Toast.LENGTH_LONG
-        ).show();
+        btnRegister.setEnabled(false);
+        btnRegister.setText("Registering...");
+
+        new Thread(new Runnable() {
+            @Override
+            public void run() {
+
+                HttpURLConnection connection = null;
+
+                try {
+                    URL url = new URL(BASE_URL);
+                    connection = (HttpURLConnection) url.openConnection();
+
+                    connection.setRequestMethod("POST");
+                    connection.setRequestProperty(
+                            "Content-Type", "application/json"
+                    );
+                    connection.setRequestProperty(
+                            "Accept", "application/json"
+                    );
+
+                    connection.setConnectTimeout(10000);
+                    connection.setReadTimeout(10000);
+                    connection.setDoOutput(true);
+
+                    JSONObject jsonObject = new JSONObject();
+
+                    jsonObject.put("name", name);
+                    jsonObject.put("email", email);
+                    jsonObject.put("password", password);
+                    jsonObject.put("phone", mobile);
+
+                    OutputStream outputStream =
+                            connection.getOutputStream();
+
+                    outputStream.write(
+                            jsonObject.toString().getBytes("UTF-8")
+                    );
+
+                    outputStream.close();
+
+                    int responseCode = connection.getResponseCode();
+
+                    InputStream inputStream;
+
+                    if (responseCode >= 200 && responseCode < 300) {
+                        inputStream = connection.getInputStream();
+                    } else {
+                        inputStream = connection.getErrorStream();
+                    }
+
+                    StringBuilder response = new StringBuilder();
+
+                    if (inputStream != null) {
+                        BufferedReader reader = new BufferedReader(
+                                new InputStreamReader(inputStream)
+                        );
+
+                        String line;
+
+                        while ((line = reader.readLine()) != null) {
+                            response.append(line);
+                        }
+
+                        reader.close();
+                        inputStream.close();
+                    }
+
+                    final String result = response.toString();
+
+                    if (responseCode == 200 || responseCode == 201) {
+
+                        mainHandler.post(new Runnable() {
+                            @Override
+                            public void run() {
+                                Toast.makeText(
+                                        RegisterActivity.this,
+                                        "Registration successful!",
+                                        Toast.LENGTH_LONG
+                                ).show();
+
+                                btnRegister.setEnabled(true);
+                                btnRegister.setText("Register");
+                            }
+                        });
+
+                    } else {
+
+                        mainHandler.post(new Runnable() {
+                            @Override
+                            public void run() {
+                                Toast.makeText(
+                                        RegisterActivity.this,
+                                        result.isEmpty()
+                                                ? "Registration failed"
+                                                : result,
+                                        Toast.LENGTH_LONG
+                                ).show();
+
+                                btnRegister.setEnabled(true);
+                                btnRegister.setText("Register");
+                            }
+                        });
+                    }
+
+                } catch (Exception e) {
+
+                    mainHandler.post(new Runnable() {
+                        @Override
+                        public void run() {
+                            Toast.makeText(
+                                    RegisterActivity.this,
+                                    "Connection error: " + e.getMessage(),
+                                    Toast.LENGTH_LONG
+                            ).show();
+
+                            btnRegister.setEnabled(true);
+                            btnRegister.setText("Register");
+                        }
+                    });
+
+                } finally {
+                    if (connection != null) {
+                        connection.disconnect();
+                    }
+                }
+            }
+        }).start();
     }
 }

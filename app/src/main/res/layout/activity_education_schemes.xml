@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F7FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:id="@+id/btnEducationBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="←  Back"
+            android:textColor="#246BCE"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#173B67"
+            android:padding="22dp"
+            android:layout_marginTop="10dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Education &amp; Government Schemes"
+                android:textColor="#FFFFFF"
+                android:textSize="23sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Discover scholarships and government support programmes for students."
+                android:textColor="#E3EDFA"
+                android:textSize="14sp"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scholarship Portals"
+            android:textColor="#173B67"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- MahaDBT -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="3dp"
+            android:layout_marginBottom="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="17dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. MahaDBT – Maharashtra Scholarships"
+                    android:textColor="#173B67"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The Maharashtra Government's Direct Benefit Transfer portal provides access to eligible scholarship, fee assistance and other benefit schemes."
+                    android:textColor="#475569"
+                    android:textSize="14sp"
+                    android:layout_marginTop="9dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Who may be eligible?\n• Eligible Maharashtra students\n• School, diploma, undergraduate and postgraduate students, depending on the scheme\n• Applicants meeting the scheme's category, income, course and academic conditions"
+                    android:textColor="#475569"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Common documents to prepare:\n• Previous examination marksheets\n• Admission or bonafide certificate\n• Income certificate, if required\n• Domicile certificate, if required\n• Caste or non-creamy layer certificate, if applicable\n• Bank account details as requested by the portal"
+                    android:textColor="#475569"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:id="@+id/btnMahaDBT"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="center"
+                    android:text="Open MahaDBT 2.0 Portal  ↗"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:background="#246BCE"
+                    android:layout_marginTop="15dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- NSP -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="3dp"
+            android:layout_marginBottom="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="17dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2. National Scholarship Portal (NSP)"
+                    android:textColor="#173B67"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The Government of India's portal provides access to eligible central and other participating scholarship schemes."
+                    android:textColor="#475569"
+                    android:textSize="14sp"
+                    android:layout_marginTop="9dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Who may be eligible?\n• Students meeting the conditions of an available scheme\n• Eligibility may depend on marks, family income, course, institution or other criteria\n• Fresh and renewal applicants must follow the relevant scheme rules"
+                    android:textColor="#475569"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Common documents or details:\n• Previous examination marksheets\n• Current admission details\n• Income or category certificate, if required\n• Bank account details\n• Aadhaar or enrolment details for OTR, as instructed by NSP"
+                    android:textColor="#475569"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    android:id="@+id/btnNSP"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:gravity="center"
+                    android:text="Open National Scholarship Portal  ↗"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:background="#246BCE"
+                    android:layout_marginTop="15dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Application steps -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="3dp"
+            android:layout_marginBottom="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="17dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="General Application Process"
+                    android:textColor="#173B67"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. Open the relevant official scholarship portal.\n\n2. Read the scheme description and eligibility conditions.\n\n3. Complete the required registration or OTR process.\n\n4. Sign in and complete your student profile.\n\n5. Select the suitable scholarship scheme.\n\n6. Enter the requested academic and personal details.\n\n7. Upload the documents requested by that scheme.\n\n8. Review and submit the application.\n\n9. Save your application reference number and check its status regularly.\n\n10. Complete any verification requested by your institution."
+                    android:textColor="#475569"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Important -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Important: Every scholarship has different eligibility rules and deadlines. Check the current academic year, scheme guidelines and application dates on the official portal. Never share your password or OTP with anyone."
+            android:textColor="#9A5B12"
+            android:textSize="13sp"
+            android:background="#FFF4DF"
+            android:padding="14dp"
+            android:layout_marginBottom="18dp" />
+
+    </LinearLayout>
+</ScrollView>
